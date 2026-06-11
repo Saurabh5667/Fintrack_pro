@@ -1,0 +1,24 @@
+{
+  "name": "fintrackpro",
+  "version": "1.0.0",
+  "description": "FinTrackPro - Fullstack Application",
+  "scripts": {
+    "start": "node ram/app.js",
+    "dev:backend": "npm run dev --prefix ram",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "install:all": "npm install && npm install --prefix ram && npm install --prefix frontend",
+    "build:frontend": "npm run build --prefix frontend"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^9.6.3"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "nodemon": "^3.1.14"
+  }
+}
